@@ -686,7 +686,7 @@ evidence, not a security proof.
 
 ### Continuous integration
 
-`verify.yml` runs the suite on every push across `ubuntu-22.04` and `macos-14`.
+`verify.yml` runs the suite on every push across `ubuntu-22.04` and `macos-15`.
 `release.yml` gates releases: it runs the same checks, validates the GoReleaser
 configuration, and then publishes.
 
